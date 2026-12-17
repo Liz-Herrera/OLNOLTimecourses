@@ -36,7 +36,7 @@ perfsData = [perfsCounter.uniqueValues, perfsCounter.counts]; % perfsData return
 sortedPerfsData = sortrows(perfsData, -1);
 
 % --- Define your target value ---
-targetVal = 0.45;  % change this to any accuracy threshold = the "real" tr1teo totasl_perf/accuracy value without scrambling
+targetVal = 0.6528;  % change this to any accuracy threshold = the "real" tr1teo totasl_perf/accuracy value without scrambling
 
 % --- Find all values >= target ---
 higherIdx = sortedPerfsData(:,1) >= targetVal;
